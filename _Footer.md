@@ -1,3 +1,3 @@
-<img style="text-align: center;">
-</img>
+<center>
 ![](https://i.imgur.com/1Tr457S.png)
+</center>
