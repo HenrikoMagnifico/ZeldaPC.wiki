@@ -9,8 +9,9 @@ _**What is ZeldaPC?**_
 _### But without further ado, here is the download!_
 
 **Changelog:**
-
+<details>
 **1.0.0A**
 * Initial Release
+</details>
 
 Download [1.0.0A]
