@@ -1,10 +1,12 @@
 ## Welcome to the ZeldaPC GitHub page! 
 
-### You probably got here via some Webpage or YouTube video, and chances are high that you already know some about what this project is, so if you want you can skip the spoiler paragraph below and go directly to "important info"! For you who don't know what this is, please visit this site;
+### You probably got here via some Webpage or YouTube video, and chances are high that you already know some about what this project is, so if you want you can skip the spoiler paragraph below and go directly to "important info"!
 
+_**What is ZeldaPC?**_
 <details>
 
-Does it work?
+Please visit this site for a brief showcase of what ZeldaPC is;
+[https://zeldapcgame.wixsite.com/zeldapc](https://zeldapcgame.wixsite.com/zeldapc)
 
 </details>
 
