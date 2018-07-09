@@ -14,5 +14,4 @@ _### But without further ado, here is the download!_
 * Initial Release
 </details>
 
-
-Download [1.0.0A]
+[Download [1.0.0A]](http://gestyy.com/wJDHIc)
